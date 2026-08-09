@@ -9,7 +9,7 @@
 Escape Byte follows a multiplayer, cross-platform and client-server architecture.
 
 The main components are:
-
+```text
 ┌─────────────────────────────────────────────────────────────┐
 │                       ESCAPE BYTE                           │
 │                                                             │
@@ -55,7 +55,7 @@ The main components are:
 │                                                             │
 │  Users │ Games │ Scores │ Future project entities          │
 └─────────────────────────────────────────────────────────────┘
-
+```
 ---
 
 🧩 Main Components
@@ -106,6 +106,7 @@ The Unity client is responsible for:
 
 The Unity project will follow the following base structure:
 
+```text
 Assets/
 ├── Art/
 ├── Audio/
@@ -115,9 +116,11 @@ Assets/
 ├── Scripts/
 ├── UI/
 └── Settings/
+```
 
 Main folders
 
+```text
 Folder| Purpose
 "Art/"| 3D models, textures and visual assets
 "Audio/"| Music and sound effects
@@ -127,6 +130,7 @@ Folder| Purpose
 "Scripts/"| C# scripts
 "UI/"| User interface
 "Settings/"| Project configuration
+```
 
 ---
 
@@ -147,6 +151,7 @@ These technologies provide the foundation for cooperative multiplayer.
 
 The basic multiplayer flow is:
 
+```text
 Player
    ↓
 Main Menu
@@ -164,6 +169,7 @@ Players Connected
 Game Start
    ↓
 Level
+```
 
 ---
 
@@ -175,6 +181,7 @@ Host
 
 The host is responsible for creating the multiplayer session.
 
+```text
 Host
  ↓
 Create Session
@@ -186,9 +193,11 @@ Share Code
 Start Game
 
 Client
+```
 
 The client uses the provided code to join an existing session.
 
+```text
 Client
  ↓
 Enter Join Code
@@ -198,6 +207,7 @@ Find Session
 Connect
  ↓
 Join Game
+```
 
 ---
 
@@ -207,6 +217,7 @@ Relay will be used as part of the multiplayer infrastructure.
 
 The intended flow is:
 
+```text
 Host
   ↓
 Relay
@@ -214,6 +225,7 @@ Relay
 Internet
   ↓
 Client
+```
 
 The exact implementation will be developed during the multiplayer sprints.
 
@@ -223,11 +235,13 @@ The exact implementation will be developed during the multiplayer sprints.
 
 The multiplayer system must enforce the project's maximum player limit.
 
+```text
 1 player   → ✅ Allowed
 2 players  → ✅ Allowed
 3 players  → ✅ Allowed
 4 players  → ✅ Allowed
 5 players  → ❌ Rejected
+```
 
 The maximum capacity is:
 
@@ -268,6 +282,7 @@ The backend is expected to manage:
 
 The initial backend structure is:
 
+```text
 src/
 ├── app.js
 ├── routes/
@@ -280,14 +295,17 @@ src/
 ├── models/
 ├── middleware/
 └── config/
+```
 
 The routes defined for the project are:
 
+```text
 /api/auth
 /api/users
 /api/games
 /api/scores
 /api/leaderboard
+```
 
 ---
 
@@ -307,6 +325,7 @@ Sequelize will be used as the ORM between the Node.js backend and PostgreSQL.
 
 The communication flow is:
 
+```text
 Unity
   │
   │ HTTP / REST
@@ -316,6 +335,7 @@ Express.js
   │ Sequelize
   ▼
 PostgreSQL
+```
 
 The database is responsible for persistent information that must remain available beyond a single game session.
 
@@ -351,6 +371,7 @@ Unity and the backend will communicate through REST APIs when persistent or cent
 
 General flow:
 
+```text
 🎮 Unity
    │
    │ HTTP Request
@@ -368,6 +389,7 @@ General flow:
    │ JSON Response
    ▼
 🎮 Unity
+```
 
 ---
 
@@ -377,6 +399,7 @@ Authentication will be handled by the backend.
 
 General flow:
 
+```text
 Player
    ↓
 Login
@@ -394,6 +417,7 @@ Generate authentication token
 Return response
    ↓
 Unity
+```
 
 Protected API endpoints will require valid authentication.
 
@@ -458,7 +482,7 @@ Escape Byte must support:
 The architecture therefore separates platform-dependent input from the core gameplay systems.
 
 Input
-
+```text
                  Input System
                       │
         ┌─────────────┼─────────────┐
@@ -466,6 +490,7 @@ Input
        Web          Android         iOS
         │             │             │
  Keyboard + Mouse   Touch          Touch
+```
 
 The Unity Input System will be used to manage these platform differences.
 
@@ -475,6 +500,7 @@ The Unity Input System will be used to manage these platform differences.
 
 A simplified game session can be represented as:
 
+```text
                   CREATE SESSION
                         │
                         ▼
@@ -490,10 +516,10 @@ A simplified game session can be represented as:
                      LEVEL
                         │
               ┌─────────┴─────────┐
-              │                   │
-              ▼                   ▼
-          PUZZLES              TIMER
-              │                   │
+              │                      │
+              ▼                      ▼
+          PUZZLES                   TIMER
+              │                      │
               └─────────┬─────────┘
                         ▼
                     GAME END
@@ -503,6 +529,7 @@ A simplified game session can be represented as:
                         │
                         ▼
                    LEADERBOARD
+```
 
 ---
 
