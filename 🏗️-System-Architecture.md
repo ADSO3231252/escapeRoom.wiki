@@ -536,40 +536,6 @@ Code and project structures should remain organized and understandable for the e
 
 ---
 
-🚧 Current Architecture Status
-
-The architecture will evolve throughout the project.
-
-Sprint 0
-
-Initial foundations:
-
-- GitHub.
-- Backend structure.
-- PostgreSQL connection.
-- Unity project.
-- Multiplayer foundation.
-- Scenes.
-- Input System.
-- UX/UI Design System.
-
-Sprint 1
-
-Expected progression:
-
-- Authentication.
-- Game and score models.
-- Initial API.
-- Main Menu.
-- Tutorial.
-- Level 1.
-- Interaction system.
-- Initial puzzles.
-- Multiplayer lobby.
-- Player synchronization.
-
----
-
 📚 Related Documentation
 
 - 🏠 "Home" (Home)
