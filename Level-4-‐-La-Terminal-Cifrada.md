@@ -208,7 +208,7 @@ Pending.
 
 ### Architecture diagram
 
-Pending.
+<img width="1262" height="1071" alt="arquitectura_nivel04 drawio 0" src="https://github.com/user-attachments/assets/72a6a940-07a8-4bc2-9dbd-f3d0e9b87b96" />
 
 ### Activity diagram
 
