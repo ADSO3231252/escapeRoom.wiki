@@ -1,0 +1,187 @@
+# Level 4 - La Terminal Cifrada
+
+**Team:** Flutter Team 1
+**Members:** Luiyer Gamaiel, Karen Herrera, Jhoan Marín, Johan Esteban Lemus, Jhoan Almario
+**Platform:** Android and iOS (Flutter)
+
+## About the level
+
+Luna enters a dark room. The only light comes from a terminal that asks for a password. To open the door she has to solve three puzzles in order:
+
+| # | Puzzle | What the player does | Answer |
+|---|---|---|---|
+| 1 | Binary message | Turns four groups of 8 bits into letters | LUNA |
+| 2 | Caesar cipher | Moves each letter two positions back (NWPC) | LUNA |
+| 3 | Final password | Joins the word with the sector number | LUNA4 |
+
+The player needs Key 3 to enter and gets Key 4 at the end.
+
+## User stories
+
+Each story is next to the view where it happens. Jira tasks are under the label `level4`.
+
+Priority: **High** = needed to finish the level. **Medium** = makes the level better.
+
+---
+
+### View 1 - Dark Room
+
+<img width="1300" height="816" alt="level4-01-dark-room" src="https://github.com/user-attachments/assets/d40b2947-3211-46c5-acf8-a6638b6b54ee" />
+
+**US-L4-01 Enter the level with Key 3** (High)
+As a player, I want to enter Level 4 only after I get Key 3, so that I follow the order of the story.
+
+- With Key 3, Level 4 opens when Level 3 is finished.
+- Without Key 3, Level 4 stays locked.
+- If there is a saved game in Level 4, the player continues there.
+
+**US-L4-02 Explore the dark room** (High)
+As a player, I want to move Luna around a dark room where only the terminal is lit, so that I understand what to do.
+
+- The room is dark and the terminal is the only thing with light.
+- The message "La sala está a oscuras. Solo una terminal ilumina el lugar." shows up.
+- Luna cannot go through the walls or the closed door.
+- The door has a red light because it is locked.
+
+**US-L4-03 Use the terminal** (High)
+As a player, I want to get close to the terminal and tap it, so that I can start working on the password.
+
+- When Luna is close, the hint "Toca la terminal" appears.
+- If Luna is far, tapping the terminal does nothing.
+- If Luna is close, tapping the terminal opens the terminal view.
+
+---
+
+### View 2 - Locked Terminal
+
+<img width="1300" height="816" alt="level4-02-locked-terminal" src="https://github.com/user-attachments/assets/7b3598a8-0308-4960-bbc0-3a971c484835" />
+
+**US-L4-04 See the locked terminal** (High)
+As a player, I want to see that the terminal is locked and asks for a password, so that I know what I have to solve.
+
+- The terminal shows ACCESS DENIED and ENTER PASSWORD.
+- The player can close the terminal and go back to the room without losing progress.
+
+**US-L4-05 See the HUD during the level** (Medium)
+As a player, I want to see the time left, my keys and the pause button, so that I can control my game.
+
+- The global timer stays visible and keeps running.
+- Pausing stops the time. When the player comes back, the same puzzle is open.
+- If the time reaches zero, the defeat screen shows up.
+
+---
+
+### View 3 - Binary Message
+
+<img width="1300" height="816" alt="level4-03-binary-message" src="https://github.com/user-attachments/assets/87a4de9b-3c37-4b8f-821e-65d97f40e477" />
+
+**US-L4-06 Solve the binary message** (High)
+As a player, I want to translate a binary message, so that I find the first word of the password.
+
+- The screen shows `01001100 01010101 01001110 01000001` and four boxes for the answer.
+- Writing LUNA solves the puzzle and opens puzzle 2.
+- Lowercase letters are also accepted.
+- Any other word shows the error message.
+
+**US-L4-07 See the puzzle progress** (Medium)
+As a player, I want to know which puzzle I am on, so that I know how much is left.
+
+- The terminal shows 1/3, 2/3 or 3/3.
+- The number changes when a puzzle is solved.
+
+---
+
+### View 4 - Caesar Cipher
+
+<img width="1300" height="816" alt="level4-04-caesar-cipher" src="https://github.com/user-attachments/assets/7101bf26-734e-4f71-af37-1925d1c68316" />
+
+**US-L4-08 Solve the Caesar cipher** (High)
+As a player, I want to decode a text by moving its letters, so that I confirm the key word.
+
+- The screen shows the text NWPC and the hint "Retrocede dos posiciones".
+- Writing LUNA solves the puzzle and opens puzzle 3.
+- Puzzle 2 cannot be opened before puzzle 1 is solved.
+
+**US-L4-09 Ask for hints** (High)
+As a player, I want to ask for a hint when I am stuck, so that I can keep playing.
+
+- The **?** button shows a hint for the current puzzle.
+- Easy mode gives full explanations. Normal mode gives short hints. Hard mode gives very few.
+- When there are no hints left, the message "No quedan pistas disponibles" appears.
+
+The number of hints per mode is still to be agreed with the Game Design team.
+
+---
+
+### View 5 - Wrong Password
+
+<img width="1300" height="816" alt="level4-05-wrong-password" src="https://github.com/user-attachments/assets/1ecc5bdd-7dd6-4519-9d6b-c54f38704eb4" />
+
+**US-L4-10 Enter the final password** (High)
+As a player, I want to write the final password in the terminal, so that I unlock the exit.
+
+- The terminal shows "LUNA + 4" and a field for the password.
+- Writing LUNA4 gives access.
+- Spaces before or after the password are ignored.
+- An empty field does not count as a failed attempt.
+
+**US-L4-11 Get an error message** (High)
+As a player, I want to know clearly when my answer is wrong, so that I can try again.
+
+- The terminal shows ACCESS DENIED in red with the attempt number.
+- The boxes turn red and then get cleared.
+- There is no limit of attempts. Only the global time keeps running.
+
+---
+
+### View 6 - Access Granted
+
+<img width="1300" height="816" alt="level4-06-access-granted" src="https://github.com/user-attachments/assets/80f37cee-7d53-48b7-9125-621864bba626" />
+
+**US-L4-12 See the access confirmation** (High)
+As a player, I want a clear confirmation when the password is right, so that I know I finished the level.
+
+- The terminal shows ACCESS GRANTED in green.
+- The message "ACCESO AL NÚCLEO AUTORIZADO" appears.
+- The room lights up and the door opens.
+
+**US-L4-13 Get Key 4** (High)
+As a player, I want to receive Key 4 when I finish the level, so that I can enter Level 5.
+
+- Key 4 appears when the door opens.
+- The key counter goes from 3/5 to 4/5.
+- The key is not given twice if the level is loaded again.
+
+**US-L4-14 Save the progress** (High)
+As a player, I want the game to save by itself when I finish the level, so that I do not lose my progress.
+
+- The game saves after the player gets Key 4.
+- It saves the level, the difficulty, the keys and the time left.
+- The message "Progreso guardado" appears.
+- If saving fails, the game tries again and the player is not blocked.
+
+**US-L4-15 Go to Level 5** (High)
+As a player, I want to go to the next sector when I walk through the door, so that the story continues.
+
+- Level 5 loads when Luna crosses the open door.
+- If the game is still saving, the change of level waits.
+
+---
+
+### All views
+
+**US-L4-16 Play on Android and iOS** (High)
+As a player, I want to play the level on my phone, so that I can use the device I have.
+
+- Tapping an answer field opens the phone keyboard.
+- The level is played in landscape.
+- Buttons are big enough to tap easily.
+
+The iOS version uses the same code. It is built on a Mac with Xcode.
+
+## Done means
+
+- The story meets all its points.
+- It was tested on Android.
+- The code is in its own branch and went into `team/flutter-1` with a reviewed pull request.
+- It does not break other levels.
