@@ -185,3 +185,33 @@ The iOS version uses the same code. It is built on a Mac with Xcode.
 - It was tested on Android.
 - The code is in its own branch and went into `team/flutter-1` with a reviewed pull request.
 - It does not break other levels.
+
+## Done means
+
+## Diagrams
+
+### Component diagram
+
+
+<img width="892" height="502" alt="Diagrama de componentes (1)" src="https://github.com/user-attachments/assets/6c62838e-dd7b-488e-9dde-dfd14e8d14c7" />
+
+
+The level scene contains the terminal. The terminal shows the three puzzles, and the puzzles can ask for hints. When the last puzzle is solved the door opens and the player gets Key 4 for Level 5. The progress is saved in the phone.
+
+### Deployment diagram
+
+Pending.
+
+### Class diagram
+
+Pending.
+
+### Architecture diagram
+
+Pending.
+
+### Activity diagram
+
+Pending.
+
+
