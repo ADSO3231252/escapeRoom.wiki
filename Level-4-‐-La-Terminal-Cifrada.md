@@ -16,6 +16,8 @@ Luna enters a dark room. The only light comes from a terminal that asks for a pa
 
 The player needs Key 3 to enter and gets Key 4 at the end.
 
+The level has a time limit of 5 minutes. Wrong answers do not take time away. If the time runs out, the player can try the level again.
+
 ## User stories
 
 Each story is next to the view where it happens. Jira tasks are under the label `level4`.
@@ -65,7 +67,7 @@ As a player, I want to see that the terminal is locked and asks for a password, 
 **US-L4-05 See the HUD during the level** (Medium)
 As a player, I want to see the time left, my keys and the pause button, so that I can control my game.
 
-- The global timer stays visible and keeps running.
+- The level timer stays visible and keeps running.
 - Pausing stops the time. When the player comes back, the same puzzle is open.
 - If the time reaches zero, the defeat screen shows up.
 
@@ -130,7 +132,7 @@ As a player, I want to know clearly when my answer is wrong, so that I can try a
 
 - The terminal shows ACCESS DENIED in red with the attempt number.
 - The boxes turn red and then get cleared.
-- There is no limit of attempts. Only the global time keeps running.
+- There is no limit of attempts. Only the level timer keeps running.
 
 ---
 
