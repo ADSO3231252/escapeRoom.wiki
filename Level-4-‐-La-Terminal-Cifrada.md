@@ -212,6 +212,8 @@ Pending.
 
 ### Activity diagram
 
-Pending.
+<img width="712" height="777" alt="activity-diagram drawio" src="https://github.com/user-attachments/assets/1be87f40-a2ac-46d4-8d57-e1723354e16a" />
+
+
 
 
