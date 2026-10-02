@@ -63,7 +63,6 @@ As a player, I want to see that the terminal is locked and asks for a password, 
 
 - The terminal shows ACCESS DENIED and ENTER PASSWORD.
 - The player can close the terminal and go back to the room without losing progress.
-Saving to the server depends on the backend team. Level 4 shows the notice only.
 
 **US-L4-05 See the time left during the level** (Medium)
 As a player, I want to see the time left, so that I know how much I have to finish.
@@ -161,6 +160,8 @@ As a player, I want the game to save by itself when I finish the level, so that 
 - The message "Progreso guardado" appears.
 - If saving fails, the game tries again and the player is not blocked.
 
+Saving to the server depends on the backend team. Level 4 shows the notice only.
+
 **US-L4-15 Go to Level 5** (High)
 As a player, I want to go to the next sector when I walk through the door, so that the story continues.
 
@@ -225,11 +226,11 @@ The level scene contains the terminal. The terminal shows the three puzzles, and
 
 ### Deployment diagram
 
-<img width="920" height="727" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/fb071abd-ae79-4ff3-b6e2-0d4252008af5" />
+<img width="920" height="727" alt="deployment-diagram" src="https://github.com/user-attachments/assets/fb071abd-ae79-4ff3-b6e2-0d4252008af5" />
 
 ### Class diagram
 
-<img width="1210" height="693" alt="Diagrama de despliegue-drawio" src="https://github.com/user-attachments/assets/099ff310-428b-4336-9f2a-44a09eaa9f4b" />
+<img width="1210" height="693" alt="class-diagram" src="https://github.com/user-attachments/assets/099ff310-428b-4336-9f2a-44a09eaa9f4b" />
 
 ### Architecture diagram
 
