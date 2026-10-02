@@ -190,6 +190,34 @@ The iOS version uses the same code. It is built on a Mac with Xcode.
 
 ## Done means
 
+## Screenshots on Android
+
+Taken by Johan Esteban Lemus on a ZTE Blade A35e while testing the level.
+
+### 1. Dark Room
+
+<img width="1280" height="576" alt="level4-android-01-dark-room" src="https://github.com/user-attachments/assets/602dfeb9-302e-4d83-b36c-0cbfea3eb789" />
+
+### 2. Locked Terminal
+
+<img width="1280" height="576" alt="level4-android-02-locked-terminal" src="https://github.com/user-attachments/assets/e3bba7d3-73c4-4b70-b57c-325ad3e263da" />
+
+### 3. Binary Message
+
+<img width="1280" height="576" alt="level4-android-03-binary-message" src="https://github.com/user-attachments/assets/dd98c970-780a-4938-b050-5a14a3ad8258" />
+
+### 4. Caesar Cipher
+
+<img width="1280" height="576" alt="level4-android-04-caesar-cipher" src="https://github.com/user-attachments/assets/1d4770a0-6595-45d0-9b0d-31f1e9a4bc33" />
+
+### 5. Wrong Password
+
+<img width="1600" height="770" alt="level4-android-05-wrong-password" src="https://github.com/user-attachments/assets/7f062340-4d6d-4ad2-85e8-f63012313ed4" />
+
+### 6. Access Granted
+
+<img width="1280" height="576" alt="level4-android-06-access-granted" src="https://github.com/user-attachments/assets/83ac81ca-47df-4943-af2b-a68cc15e5651" />
+
 ## Diagrams
 
 ### Component diagram
