@@ -63,13 +63,14 @@ As a player, I want to see that the terminal is locked and asks for a password, 
 
 - The terminal shows ACCESS DENIED and ENTER PASSWORD.
 - The player can close the terminal and go back to the room without losing progress.
+Saving to the server depends on the backend team. Level 4 shows the notice only.
 
-**US-L4-05 See the HUD during the level** (Medium)
-As a player, I want to see the time left, my keys and the pause button, so that I can control my game.
+**US-L4-05 See the time left during the level** (Medium)
+As a player, I want to see the time left, so that I know how much I have to finish.
 
-- The level timer stays visible and keeps running.
-- Pausing stops the time. When the player comes back, the same puzzle is open.
-- If the time reaches zero, the defeat screen shows up.
+- The timer stays visible in the room and in the terminal.
+- The level has a limit of 5 minutes.
+- If the time reaches zero, the "time is up" screen shows up with a retry button.
 
 ---
 
@@ -108,10 +109,8 @@ As a player, I want to decode a text by moving its letters, so that I confirm th
 As a player, I want to ask for a hint when I am stuck, so that I can keep playing.
 
 - The **?** button shows a hint for the current puzzle.
-- Easy mode gives full explanations. Normal mode gives short hints. Hard mode gives very few.
-- When there are no hints left, the message "No quedan pistas disponibles" appears.
-
-The number of hints per mode is still to be agreed with the Game Design team.
+- Tapping **?** again shows the next hint.
+- After the last hint, the first one shows up again.
 
 ---
 
@@ -226,11 +225,11 @@ The level scene contains the terminal. The terminal shows the three puzzles, and
 
 ### Deployment diagram
 
-Pending.
+<img width="920" height="727" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/fb071abd-ae79-4ff3-b6e2-0d4252008af5" />
 
 ### Class diagram
 
-Pending.
+<img width="1210" height="693" alt="Diagrama de despliegue-drawio" src="https://github.com/user-attachments/assets/099ff310-428b-4336-9f2a-44a09eaa9f4b" />
 
 ### Architecture diagram
 
