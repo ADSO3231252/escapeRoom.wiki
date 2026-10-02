@@ -28,7 +28,7 @@ Priority: **High** = needed to finish the level. **Medium** = makes the level be
 
 ### View 1 - Dark Room
 
-<img width="1300" height="816" alt="level4-01-dark-room" src="https://github.com/user-attachments/assets/d40b2947-3211-46c5-acf8-a6638b6b54ee" />
+<img width="1300" height="816" alt="level4-01-dark-room" src="https://github.com/user-attachments/assets/9a2ba434-a661-4cc6-9b7c-5c7cfc2e3a2a" />
 
 **US-L4-01 Enter the level with Key 3** (High)
 As a player, I want to enter Level 4 only after I get Key 3, so that I follow the order of the story.
@@ -56,7 +56,7 @@ As a player, I want to get close to the terminal and tap it, so that I can start
 
 ### View 2 - Locked Terminal
 
-<img width="1300" height="816" alt="level4-02-locked-terminal" src="https://github.com/user-attachments/assets/7b3598a8-0308-4960-bbc0-3a971c484835" />
+<img width="1300" height="816" alt="level4-02-locked-terminal" src="https://github.com/user-attachments/assets/f381d022-9161-4da0-8e85-01c418310e3e" />
 
 **US-L4-04 See the locked terminal** (High)
 As a player, I want to see that the terminal is locked and asks for a password, so that I know what I have to solve.
@@ -75,7 +75,7 @@ As a player, I want to see the time left, my keys and the pause button, so that 
 
 ### View 3 - Binary Message
 
-<img width="1300" height="816" alt="level4-03-binary-message" src="https://github.com/user-attachments/assets/87a4de9b-3c37-4b8f-821e-65d97f40e477" />
+<img width="1300" height="816" alt="level4-03-binary-message" src="https://github.com/user-attachments/assets/9fa8c46e-6dad-44d7-857b-9c353677d3ca" />
 
 **US-L4-06 Solve the binary message** (High)
 As a player, I want to translate a binary message, so that I find the first word of the password.
@@ -95,7 +95,7 @@ As a player, I want to know which puzzle I am on, so that I know how much is lef
 
 ### View 4 - Caesar Cipher
 
-<img width="1300" height="816" alt="level4-04-caesar-cipher" src="https://github.com/user-attachments/assets/7101bf26-734e-4f71-af37-1925d1c68316" />
+<img width="1300" height="816" alt="level4-04-caesar-cipher" src="https://github.com/user-attachments/assets/f271ffea-a1f1-4287-a29c-4dde5b10acd2" />
 
 **US-L4-08 Solve the Caesar cipher** (High)
 As a player, I want to decode a text by moving its letters, so that I confirm the key word.
@@ -117,7 +117,7 @@ The number of hints per mode is still to be agreed with the Game Design team.
 
 ### View 5 - Wrong Password
 
-<img width="1300" height="816" alt="level4-05-wrong-password" src="https://github.com/user-attachments/assets/1ecc5bdd-7dd6-4519-9d6b-c54f38704eb4" />
+<img width="1300" height="816" alt="level4-05-wrong-password" src="https://github.com/user-attachments/assets/11ba51b0-0617-4b32-b9bc-ff6c3624b36c" />
 
 **US-L4-10 Enter the final password** (High)
 As a player, I want to write the final password in the terminal, so that I unlock the exit.
@@ -138,7 +138,7 @@ As a player, I want to know clearly when my answer is wrong, so that I can try a
 
 ### View 6 - Access Granted
 
-<img width="1300" height="816" alt="level4-06-access-granted" src="https://github.com/user-attachments/assets/80f37cee-7d53-48b7-9125-621864bba626" />
+<img width="1300" height="816" alt="level4-06-access-granted" src="https://github.com/user-attachments/assets/b7dd51b9-208f-48fe-8f88-7c9fca1db3de" />
 
 **US-L4-12 See the access confirmation** (High)
 As a player, I want a clear confirmation when the password is right, so that I know I finished the level.
@@ -175,7 +175,7 @@ As a player, I want to go to the next sector when I walk through the door, so th
 **US-L4-16 Play on Android and iOS** (High)
 As a player, I want to play the level on my phone, so that I can use the device I have.
 
-- Tapping an answer field opens the phone keyboard.
+- The terminal has its own keys, so the phone keyboard does not cover the screen.
 - The level is played in landscape.
 - Buttons are big enough to tap easily.
 
@@ -187,8 +187,6 @@ The iOS version uses the same code. It is built on a Mac with Xcode.
 - It was tested on Android.
 - The code is in its own branch and went into `team/flutter-1` with a reviewed pull request.
 - It does not break other levels.
-
-## Done means
 
 ## Screenshots on Android
 
