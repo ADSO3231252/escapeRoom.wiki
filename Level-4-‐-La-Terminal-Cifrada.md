@@ -194,9 +194,7 @@ The iOS version uses the same code. It is built on a Mac with Xcode.
 
 ### Component diagram
 
-
-<img width="892" height="502" alt="Diagrama de componentes (1)" src="https://github.com/user-attachments/assets/6c62838e-dd7b-488e-9dde-dfd14e8d14c7" />
-
+<img width="892" height="502" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/69fc001d-c90d-40b6-9b35-cb4b5d95b966" />
 
 The level scene contains the terminal. The terminal shows the three puzzles, and the puzzles can ask for hints. When the last puzzle is solved the door opens and the player gets Key 4 for Level 5. The progress is saved in the phone.
 
